@@ -793,4 +793,12 @@ module.exports = {
     }
     return host.prepareWebMedia({ url: address, referer: site + "/" }, channel);
   },
+
+  coverDecrypt() {
+    return {
+      type: "text-xor",
+      key: "12",
+      limit: 4096,
+    };
+  },
 };
